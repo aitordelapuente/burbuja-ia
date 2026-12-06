@@ -1,5 +1,5 @@
 {
-  "_ayuda": "Esquema observado de federalregister (claves y tipos, sin valores). Generado por scripts/contract/snapshots.ts desde un ejemplo mínimo (scripts/contract/fuentes.ts). Lo compara J4 (tests/contract).",
+  "_ayuda": "Esquema observado de federalregister (claves y tipos, sin valores). Generado por scripts/contract/snapshots.ts desde la respuesta en vivo (campos nuevos). Lo compara J4 (tests/contract).",
   "fuente": "federalregister",
   "esquema": {
     "type": "object",
@@ -16,7 +16,15 @@
           "type": "object",
           "properties": {
             "abstract": {
-              "type": "string"
+              "type": "union",
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "string"
+                }
+              ]
             },
             "agencies": {
               "type": "array",
@@ -33,7 +41,15 @@
                     "type": "string"
                   },
                   "parent_id": {
-                    "type": "null"
+                    "type": "union",
+                    "anyOf": [
+                      {
+                        "type": "null"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ]
                   },
                   "raw_name": {
                     "type": "string"

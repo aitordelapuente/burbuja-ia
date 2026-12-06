@@ -1,5 +1,5 @@
 {
-  "_ayuda": "Esquema observado de sec-submissions (claves y tipos, sin valores). Generado por scripts/contract/snapshots.ts desde tests/maintenance/fixtures/sec-submissions-nvda.json. Lo compara J4 (tests/contract).",
+  "_ayuda": "Esquema observado de sec-submissions (claves y tipos, sin valores). Generado por scripts/contract/snapshots.ts desde la respuesta en vivo (campos nuevos). Lo compara J4 (tests/contract).",
   "fuente": "sec-submissions",
   "esquema": {
     "type": "object",
@@ -13,7 +13,31 @@
           "recent": {
             "type": "object",
             "properties": {
+              "acceptanceDateTime": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
               "accessionNumber": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "act": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "core_type": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "fileNumber": {
                 "type": "array",
                 "items": {
                   "type": "string"
@@ -25,13 +49,43 @@
                   "type": "string"
                 }
               },
+              "filmNumber": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
               "form": {
                 "type": "array",
                 "items": {
                   "type": "string"
                 }
               },
+              "isInlineXBRL": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "isXBRL": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "isXBRLNumeric": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
               "items": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "primaryDocDescription": {
                 "type": "array",
                 "items": {
                   "type": "string"
@@ -47,6 +101,12 @@
                 "type": "array",
                 "items": {
                   "type": "string"
+                }
+              },
+              "size": {
+                "type": "array",
+                "items": {
+                  "type": "number"
                 }
               }
             }

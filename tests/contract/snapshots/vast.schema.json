@@ -1,5 +1,5 @@
 {
-  "_ayuda": "Esquema observado de vast (claves y tipos, sin valores). Generado por scripts/contract/snapshots.ts desde tests/maintenance/fixtures/vast-h100.json. Lo compara J4 (tests/contract).",
+  "_ayuda": "Esquema observado de vast (claves y tipos, sin valores). Generado por scripts/contract/snapshots.ts desde la respuesta en vivo (campos nuevos). Lo compara J4 (tests/contract).",
   "fuente": "vast",
   "esquema": {
     "type": "object",
@@ -9,23 +9,410 @@
         "items": {
           "type": "object",
           "properties": {
+            "ask_contract_id": {
+              "type": "number"
+            },
+            "avail_vol_ask_id": {
+              "type": "union",
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "avail_vol_dph": {
+              "type": "union",
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "avail_vol_size": {
+              "type": "union",
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "bundle_id": {
+              "type": "number"
+            },
+            "bundled_results": {
+              "type": "null"
+            },
+            "bw_nvlink": {
+              "type": "number"
+            },
+            "cluster_id": {
+              "type": "null"
+            },
+            "compute_cap": {
+              "type": "number"
+            },
+            "cpu_arch": {
+              "type": "string"
+            },
+            "cpu_cores": {
+              "type": "number"
+            },
+            "cpu_cores_effective": {
+              "type": "number"
+            },
+            "cpu_ghz": {
+              "type": "number"
+            },
+            "cpu_name": {
+              "type": "string"
+            },
+            "cpu_ram": {
+              "type": "number"
+            },
+            "credit_discount_max": {
+              "type": "number"
+            },
+            "cuda_max_good": {
+              "type": "number"
+            },
+            "direct_port_count": {
+              "type": "number"
+            },
+            "discount_rate": {
+              "type": "union",
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "discounted_dph_total": {
+              "type": "number"
+            },
+            "discounted_hourly": {
+              "type": "number"
+            },
+            "disk_bw": {
+              "type": "number"
+            },
+            "disk_name": {
+              "type": "string"
+            },
+            "disk_space": {
+              "type": "number"
+            },
+            "dlperf": {
+              "type": "number"
+            },
+            "dlperf_per_dphtotal": {
+              "type": "number"
+            },
+            "dph_base": {
+              "type": "number"
+            },
             "dph_total": {
+              "type": "number"
+            },
+            "dph_total_adj": {
+              "type": "number"
+            },
+            "driver_vers": {
+              "type": "union",
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "driver_version": {
+              "type": "string"
+            },
+            "duration": {
+              "type": "number"
+            },
+            "end_date": {
+              "type": "number"
+            },
+            "expected_reliability": {
+              "type": "number"
+            },
+            "external": {
+              "type": "null"
+            },
+            "flops_per_dphtotal": {
+              "type": "number"
+            },
+            "geolocation": {
+              "type": "string"
+            },
+            "geolocode": {
+              "type": "number"
+            },
+            "gpu_arch": {
+              "type": "string"
+            },
+            "gpu_display_active": {
+              "type": "boolean"
+            },
+            "gpu_frac": {
+              "type": "number"
+            },
+            "gpu_ids": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "gpu_lanes": {
+              "type": "number"
+            },
+            "gpu_max_power": {
+              "type": "number"
+            },
+            "gpu_max_temp": {
+              "type": "number"
+            },
+            "gpu_mem_bw": {
               "type": "number"
             },
             "gpu_name": {
               "type": "string"
             },
+            "gpu_ram": {
+              "type": "number"
+            },
+            "gpu_total_ram": {
+              "type": "number"
+            },
+            "has_avx": {
+              "type": "number"
+            },
+            "host_id": {
+              "type": "number"
+            },
+            "hosting_type": {
+              "type": "number"
+            },
+            "hostname": {
+              "type": "null"
+            },
             "id": {
               "type": "number"
+            },
+            "inet_down": {
+              "type": "number"
+            },
+            "inet_down_cost": {
+              "type": "number"
+            },
+            "inet_up": {
+              "type": "number"
+            },
+            "inet_up_cost": {
+              "type": "number"
+            },
+            "instance": {
+              "type": "object",
+              "properties": {
+                "discountedTotalPerHour": {
+                  "type": "number"
+                },
+                "discountTotalHour": {
+                  "type": "number"
+                },
+                "diskHour": {
+                  "type": "number"
+                },
+                "gpuCostPerHour": {
+                  "type": "number"
+                },
+                "slaPremiumPerHour": {
+                  "type": "number"
+                },
+                "totalHour": {
+                  "type": "number"
+                }
+              }
+            },
+            "internet_down_cost_per_tb": {
+              "type": "number"
+            },
+            "internet_up_cost_per_tb": {
+              "type": "number"
+            },
+            "is_bid": {
+              "type": "boolean"
+            },
+            "is_vm_deverified": {
+              "type": "boolean"
+            },
+            "logo": {
+              "type": "string"
+            },
+            "machine_id": {
+              "type": "number"
+            },
+            "min_bid": {
+              "type": "number"
+            },
+            "mobo_name": {
+              "type": "union",
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "string"
+                }
+              ]
             },
             "num_gpus": {
               "type": "number"
             },
+            "nw_disk_avg_bw": {
+              "type": "null"
+            },
+            "nw_disk_max_bw": {
+              "type": "null"
+            },
+            "nw_disk_min_bw": {
+              "type": "null"
+            },
+            "os_version": {
+              "type": "string"
+            },
+            "pci_gen": {
+              "type": "number"
+            },
+            "pcie_bw": {
+              "type": "number"
+            },
+            "public_ipaddr": {
+              "type": "string"
+            },
+            "reliability": {
+              "type": "number"
+            },
+            "reliability_mult": {
+              "type": "number"
+            },
+            "reliability2": {
+              "type": "number"
+            },
             "rentable": {
               "type": "boolean"
+            },
+            "rented": {
+              "type": "boolean"
+            },
+            "resource_type": {
+              "type": "string"
+            },
+            "rn": {
+              "type": "number"
+            },
+            "score": {
+              "type": "number"
+            },
+            "search": {
+              "type": "object",
+              "properties": {
+                "discountedTotalPerHour": {
+                  "type": "number"
+                },
+                "discountTotalHour": {
+                  "type": "number"
+                },
+                "diskHour": {
+                  "type": "number"
+                },
+                "gpuCostPerHour": {
+                  "type": "number"
+                },
+                "slaPremiumPerHour": {
+                  "type": "number"
+                },
+                "totalHour": {
+                  "type": "number"
+                }
+              }
+            },
+            "sla_broker_rate": {
+              "type": "null"
+            },
+            "sla_r_claim": {
+              "type": "number"
+            },
+            "sla_sigma_x": {
+              "type": "null"
+            },
+            "start_date": {
+              "type": "union",
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "static_ip": {
+              "type": "boolean"
+            },
+            "storage_cost": {
+              "type": "number"
+            },
+            "storage_total_cost": {
+              "type": "number"
+            },
+            "target_reliability": {
+              "type": "number"
+            },
+            "time_remaining": {
+              "type": "string"
+            },
+            "time_remaining_isbid": {
+              "type": "string"
+            },
+            "total_flops": {
+              "type": "number"
+            },
+            "vericode": {
+              "type": "number"
+            },
+            "verification": {
+              "type": "string"
+            },
+            "vms_enabled": {
+              "type": "boolean"
+            },
+            "vram_costperhour": {
+              "type": "number"
+            },
+            "webpage": {
+              "type": "null"
             }
           }
         }
+      },
+      "truncated": {
+        "type": "boolean"
       }
     }
   }

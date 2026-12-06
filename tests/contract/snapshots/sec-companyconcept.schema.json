@@ -1,11 +1,20 @@
 {
-  "_ayuda": "Esquema observado de sec-companyconcept (claves y tipos, sin valores). Generado por scripts/contract/snapshots.ts desde tests/fixtures/sec/Revenues.json. Lo compara J4 (tests/contract).",
+  "_ayuda": "Esquema observado de sec-companyconcept (claves y tipos, sin valores). Generado por scripts/contract/snapshots.ts desde la respuesta en vivo (campos nuevos). Lo compara J4 (tests/contract).",
   "fuente": "sec-companyconcept",
   "esquema": {
     "type": "object",
     "properties": {
       "cik": {
         "type": "number"
+      },
+      "description": {
+        "type": "string"
+      },
+      "entityName": {
+        "type": "string"
+      },
+      "label": {
+        "type": "string"
       },
       "tag": {
         "type": "string"
@@ -21,6 +30,9 @@
             "items": {
               "type": "object",
               "properties": {
+                "accn": {
+                  "type": "string"
+                },
                 "end": {
                   "type": "string"
                 },
@@ -31,6 +43,9 @@
                   "type": "string"
                 },
                 "fp": {
+                  "type": "string"
+                },
+                "frame": {
                   "type": "string"
                 },
                 "fy": {

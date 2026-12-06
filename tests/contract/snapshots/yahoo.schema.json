@@ -1,5 +1,5 @@
 {
-  "_ayuda": "Esquema observado de yahoo (claves y tipos, sin valores). Generado por scripts/contract/snapshots.ts desde tests/fixtures/yahoo/NVDA.json. Lo compara J4 (tests/contract).",
+  "_ayuda": "Esquema observado de yahoo (claves y tipos, sin valores). Generado por scripts/contract/snapshots.ts desde la respuesta en vivo (campos nuevos). Lo compara J4 (tests/contract).",
   "fuente": "yahoo",
   "esquema": {
     "type": "object",
@@ -18,6 +18,20 @@
                 "indicators": {
                   "type": "object",
                   "properties": {
+                    "adjclose": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "adjclose": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          }
+                        }
+                      }
+                    },
                     "quote": {
                       "type": "array",
                       "items": {
@@ -26,15 +40,31 @@
                           "close": {
                             "type": "array",
                             "items": {
-                              "type": "union",
-                              "anyOf": [
-                                {
-                                  "type": "null"
-                                },
-                                {
-                                  "type": "number"
-                                }
-                              ]
+                              "type": "number"
+                            }
+                          },
+                          "high": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          },
+                          "low": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          },
+                          "open": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          },
+                          "volume": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
                             }
                           }
                         }
@@ -45,17 +75,148 @@
                 "meta": {
                   "type": "object",
                   "properties": {
+                    "chartPreviousClose": {
+                      "type": "number"
+                    },
                     "currency": {
+                      "type": "string"
+                    },
+                    "currentTradingPeriod": {
+                      "type": "object",
+                      "properties": {
+                        "post": {
+                          "type": "object",
+                          "properties": {
+                            "end": {
+                              "type": "number"
+                            },
+                            "gmtoffset": {
+                              "type": "number"
+                            },
+                            "start": {
+                              "type": "number"
+                            },
+                            "timezone": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "pre": {
+                          "type": "object",
+                          "properties": {
+                            "end": {
+                              "type": "number"
+                            },
+                            "gmtoffset": {
+                              "type": "number"
+                            },
+                            "start": {
+                              "type": "number"
+                            },
+                            "timezone": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "regular": {
+                          "type": "object",
+                          "properties": {
+                            "end": {
+                              "type": "number"
+                            },
+                            "gmtoffset": {
+                              "type": "number"
+                            },
+                            "start": {
+                              "type": "number"
+                            },
+                            "timezone": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "dataGranularity": {
+                      "type": "string"
+                    },
+                    "exchangeName": {
                       "type": "string"
                     },
                     "exchangeTimezoneName": {
                       "type": "string"
                     },
+                    "fiftyTwoWeekHigh": {
+                      "type": "number"
+                    },
+                    "fiftyTwoWeekLow": {
+                      "type": "number"
+                    },
+                    "firstTradeDate": {
+                      "type": "number"
+                    },
+                    "fulldayChange": {
+                      "type": "number"
+                    },
+                    "fulldayChangePercent": {
+                      "type": "number"
+                    },
+                    "fulldayPrice": {
+                      "type": "number"
+                    },
+                    "fullExchangeName": {
+                      "type": "string"
+                    },
+                    "gmtoffset": {
+                      "type": "number"
+                    },
+                    "hasPrePostMarketData": {
+                      "type": "boolean"
+                    },
                     "instrumentType": {
+                      "type": "string"
+                    },
+                    "longName": {
+                      "type": "string"
+                    },
+                    "priceHint": {
+                      "type": "number"
+                    },
+                    "range": {
+                      "type": "string"
+                    },
+                    "regularMarketChangePercent": {
+                      "type": "number"
+                    },
+                    "regularMarketDayHigh": {
+                      "type": "number"
+                    },
+                    "regularMarketDayLow": {
+                      "type": "number"
+                    },
+                    "regularMarketPrice": {
+                      "type": "number"
+                    },
+                    "regularMarketTime": {
+                      "type": "number"
+                    },
+                    "regularMarketVolume": {
+                      "type": "number"
+                    },
+                    "shortName": {
                       "type": "string"
                     },
                     "symbol": {
                       "type": "string"
+                    },
+                    "timezone": {
+                      "type": "string"
+                    },
+                    "validRanges": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
                     }
                   }
                 },

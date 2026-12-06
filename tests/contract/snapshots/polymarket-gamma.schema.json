@@ -1,29 +1,302 @@
 {
-  "_ayuda": "Esquema observado de polymarket-gamma (claves y tipos, sin valores). Generado por scripts/contract/snapshots.ts desde tests/fixtures/polymarket/events-ai-bubble-burst-by.json. Lo compara J4 (tests/contract).",
+  "_ayuda": "Esquema observado de polymarket-gamma (claves y tipos, sin valores). Generado por scripts/contract/snapshots.ts desde la respuesta en vivo (campos nuevos). Lo compara J4 (tests/contract).",
   "fuente": "polymarket-gamma",
   "esquema": {
     "type": "array",
     "items": {
       "type": "object",
       "properties": {
+        "active": {
+          "type": "boolean"
+        },
+        "archived": {
+          "type": "boolean"
+        },
+        "automaticallyActive": {
+          "type": "boolean"
+        },
+        "closed": {
+          "type": "boolean"
+        },
+        "commentCount": {
+          "type": "number"
+        },
+        "competitive": {
+          "type": "number"
+        },
+        "createdAt": {
+          "type": "string"
+        },
+        "creationDate": {
+          "type": "string"
+        },
+        "cumulativeMarkets": {
+          "type": "boolean"
+        },
+        "cyom": {
+          "type": "boolean"
+        },
+        "deploying": {
+          "type": "boolean"
+        },
         "description": {
           "type": "string"
+        },
+        "enableNegRisk": {
+          "type": "boolean"
+        },
+        "enableOrderBook": {
+          "type": "boolean"
+        },
+        "endDate": {
+          "type": "string"
+        },
+        "estimateValue": {
+          "type": "boolean"
+        },
+        "eventMetadata": {
+          "type": "object",
+          "properties": {
+            "context_requires_regen": {
+              "type": "boolean"
+            }
+          }
+        },
+        "featured": {
+          "type": "boolean"
+        },
+        "featuredOrder": {
+          "type": "number"
+        },
+        "gmpChartMode": {
+          "type": "string"
+        },
+        "icon": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "image": {
+          "type": "string"
+        },
+        "liquidity": {
+          "type": "number"
+        },
+        "liquidityClob": {
+          "type": "number"
         },
         "markets": {
           "type": "array",
           "items": {
             "type": "object",
             "properties": {
+              "acceptingOrders": {
+                "type": "boolean"
+              },
+              "acceptingOrdersTimestamp": {
+                "type": "string"
+              },
+              "active": {
+                "type": "boolean"
+              },
+              "approved": {
+                "type": "boolean"
+              },
+              "archived": {
+                "type": "boolean"
+              },
+              "automaticallyActive": {
+                "type": "boolean"
+              },
+              "automaticallyResolved": {
+                "type": "boolean"
+              },
+              "bestAsk": {
+                "type": "number"
+              },
+              "bestBid": {
+                "type": "number"
+              },
+              "clearBookOnStart": {
+                "type": "boolean"
+              },
+              "clobRewards": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "assetAddress": {
+                      "type": "string"
+                    },
+                    "conditionId": {
+                      "type": "string"
+                    },
+                    "endDate": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "rewardsAmount": {
+                      "type": "number"
+                    },
+                    "rewardsDailyRate": {
+                      "type": "number"
+                    },
+                    "startDate": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
               "clobTokenIds": {
                 "type": "string"
               },
               "closed": {
                 "type": "boolean"
               },
+              "closedTime": {
+                "type": "string"
+              },
+              "comboStatus": {
+                "type": "string"
+              },
+              "competitive": {
+                "type": "number"
+              },
+              "conditionId": {
+                "type": "string"
+              },
+              "createdAt": {
+                "type": "string"
+              },
+              "customLiveness": {
+                "type": "number"
+              },
+              "cyom": {
+                "type": "boolean"
+              },
+              "deploying": {
+                "type": "boolean"
+              },
+              "deployingTimestamp": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              },
+              "enableOrderBook": {
+                "type": "boolean"
+              },
               "endDate": {
                 "type": "string"
               },
+              "endDateIso": {
+                "type": "string"
+              },
+              "fallbackResolutionType": {
+                "type": "string"
+              },
+              "featured": {
+                "type": "boolean"
+              },
+              "feeSchedule": {
+                "type": "object",
+                "properties": {
+                  "exponent": {
+                    "type": "number"
+                  },
+                  "rate": {
+                    "type": "number"
+                  },
+                  "rebateRate": {
+                    "type": "number"
+                  },
+                  "takerOnly": {
+                    "type": "boolean"
+                  }
+                }
+              },
+              "feesEnabled": {
+                "type": "boolean"
+              },
+              "feeType": {
+                "type": "string"
+              },
+              "funded": {
+                "type": "boolean"
+              },
+              "groupItemThreshold": {
+                "type": "string"
+              },
+              "groupItemTitle": {
+                "type": "string"
+              },
+              "hasReviewedDates": {
+                "type": "boolean"
+              },
+              "holdingRewardsEnabled": {
+                "type": "boolean"
+              },
+              "icon": {
+                "type": "string"
+              },
+              "id": {
+                "type": "string"
+              },
+              "image": {
+                "type": "string"
+              },
               "lastTradePrice": {
+                "type": "number"
+              },
+              "liquidity": {
+                "type": "string"
+              },
+              "liquidityClob": {
+                "type": "number"
+              },
+              "liquidityNum": {
+                "type": "number"
+              },
+              "makerBaseFee": {
+                "type": "number"
+              },
+              "manualActivation": {
+                "type": "boolean"
+              },
+              "negRisk": {
+                "type": "boolean"
+              },
+              "negRiskOther": {
+                "type": "boolean"
+              },
+              "negRiskRequestID": {
+                "type": "string"
+              },
+              "new": {
+                "type": "boolean"
+              },
+              "oneDayPriceChange": {
+                "type": "number"
+              },
+              "oneHourPriceChange": {
+                "type": "number"
+              },
+              "oneMonthPriceChange": {
+                "type": "number"
+              },
+              "oneWeekPriceChange": {
+                "type": "number"
+              },
+              "oneYearPriceChange": {
+                "type": "number"
+              },
+              "orderMinSize": {
+                "type": "number"
+              },
+              "orderPriceMinTickSize": {
                 "type": "number"
               },
               "outcomePrices": {
@@ -32,23 +305,220 @@
               "outcomes": {
                 "type": "string"
               },
+              "pendingDeployment": {
+                "type": "boolean"
+              },
               "question": {
+                "type": "string"
+              },
+              "questionID": {
+                "type": "string"
+              },
+              "ready": {
+                "type": "boolean"
+              },
+              "resolutionMechanism": {
+                "type": "string"
+              },
+              "resolutionSource": {
+                "type": "string"
+              },
+              "resolvedBy": {
+                "type": "string"
+              },
+              "restricted": {
+                "type": "boolean"
+              },
+              "rewardsMaxSpread": {
+                "type": "number"
+              },
+              "rewardsMinSize": {
+                "type": "number"
+              },
+              "rfqEnabled": {
+                "type": "boolean"
+              },
+              "seriesColor": {
+                "type": "string"
+              },
+              "showGmpOutcome": {
+                "type": "boolean"
+              },
+              "showGmpSeries": {
+                "type": "boolean"
+              },
+              "slug": {
+                "type": "string"
+              },
+              "spread": {
+                "type": "number"
+              },
+              "startDate": {
+                "type": "string"
+              },
+              "startDateIso": {
+                "type": "string"
+              },
+              "submitted_by": {
+                "type": "string"
+              },
+              "takerBaseFee": {
+                "type": "number"
+              },
+              "tradingEligible": {
+                "type": "boolean"
+              },
+              "umaBond": {
+                "type": "string"
+              },
+              "umaEndDate": {
+                "type": "string"
+              },
+              "umaResolutionStatus": {
+                "type": "string"
+              },
+              "umaResolutionStatuses": {
+                "type": "string"
+              },
+              "umaReward": {
+                "type": "string"
+              },
+              "updatedAt": {
+                "type": "string"
+              },
+              "version": {
+                "type": "string"
+              },
+              "volume": {
+                "type": "string"
+              },
+              "volume1mo": {
+                "type": "number"
+              },
+              "volume1moClob": {
+                "type": "number"
+              },
+              "volume1wk": {
+                "type": "number"
+              },
+              "volume1wkClob": {
+                "type": "number"
+              },
+              "volume1yr": {
+                "type": "number"
+              },
+              "volume1yrClob": {
+                "type": "number"
+              },
+              "volume24hr": {
+                "type": "number"
+              },
+              "volume24hrClob": {
+                "type": "number"
+              },
+              "volumeClob": {
+                "type": "number"
+              },
+              "volumeNum": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "negRisk": {
+          "type": "boolean"
+        },
+        "negRiskAugmented": {
+          "type": "boolean"
+        },
+        "new": {
+          "type": "boolean"
+        },
+        "openInterest": {
+          "type": "number"
+        },
+        "pendingDeployment": {
+          "type": "boolean"
+        },
+        "resolutionSource": {
+          "type": "string"
+        },
+        "restricted": {
+          "type": "boolean"
+        },
+        "showAllOutcomes": {
+          "type": "boolean"
+        },
+        "showMarketImages": {
+          "type": "boolean"
+        },
+        "slug": {
+          "type": "string"
+        },
+        "sortBy": {
+          "type": "string"
+        },
+        "startDate": {
+          "type": "string"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "createdAt": {
+                "type": "string"
+              },
+              "forceShow": {
+                "type": "boolean"
+              },
+              "id": {
+                "type": "string"
+              },
+              "isCarousel": {
+                "type": "boolean"
+              },
+              "label": {
+                "type": "string"
+              },
+              "publishedAt": {
                 "type": "string"
               },
               "slug": {
                 "type": "string"
               },
-              "volume": {
+              "updatedAt": {
                 "type": "string"
               }
             }
           }
         },
-        "slug": {
+        "ticker": {
           "type": "string"
         },
         "title": {
           "type": "string"
+        },
+        "updatedAt": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "volume": {
+          "type": "number"
+        },
+        "volume1mo": {
+          "type": "number"
+        },
+        "volume1wk": {
+          "type": "number"
+        },
+        "volume1yr": {
+          "type": "number"
+        },
+        "volume24hr": {
+          "type": "number"
         }
       }
     }

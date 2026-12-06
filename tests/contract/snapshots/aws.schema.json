@@ -1,5 +1,5 @@
 {
-  "_ayuda": "Esquema observado de aws (claves y tipos, sin valores). Generado por scripts/contract/snapshots.ts desde tests/maintenance/fixtures/aws.json. Lo compara J4 (tests/contract).",
+  "_ayuda": "Esquema observado de aws (claves y tipos, sin valores). Generado por scripts/contract/snapshots.ts desde la respuesta en vivo (campos nuevos). Lo compara J4 (tests/contract).",
   "fuente": "aws",
   "esquema": {
     "type": "object",
@@ -7,7 +7,22 @@
       "manifest": {
         "type": "object",
         "properties": {
+          "accessType": {
+            "type": "string"
+          },
           "currencyCode": {
+            "type": "string"
+          },
+          "ETLIngestionTriggerDate": {
+            "type": "string"
+          },
+          "hawkFilePublicationDate": {
+            "type": "string"
+          },
+          "serviceId": {
+            "type": "string"
+          },
+          "source": {
             "type": "string"
           }
         }
@@ -20,7 +35,13 @@
             "items": {
               "type": "object",
               "properties": {
+                "Instance Family": {
+                  "type": "string"
+                },
                 "Instance Type": {
+                  "type": "string"
+                },
+                "License Model": {
                   "type": "string"
                 },
                 "Location": {
@@ -29,10 +50,28 @@
                 "Memory": {
                   "type": "string"
                 },
+                "Network Performance": {
+                  "type": "string"
+                },
+                "Operating System": {
+                  "type": "string"
+                },
+                "plc:InstanceFamily": {
+                  "type": "string"
+                },
+                "plc:OperatingSystem": {
+                  "type": "string"
+                },
+                "Pre Installed S/W": {
+                  "type": "string"
+                },
                 "price": {
                   "type": "string"
                 },
                 "rateCode": {
+                  "type": "string"
+                },
+                "Storage": {
                   "type": "string"
                 },
                 "vCPU": {
