@@ -5,9 +5,10 @@
 name: research
 
 on:
-  schedule:
-    - cron: '30 6 * * *' # diario: GPU oficial, SEC (NVDA y ANT), eventos c5/c6, frentes y regulación
-    - cron: '0 7 * * 1' # lunes: financiación de los laboratorios, OPV y descubrimiento de Polymarket
+  # PAUSADO (8 dic 2026): para reactivar, quitar el "# " de las líneas de schedule.
+#   schedule:
+#     - cron: '30 6 * * *' # diario: GPU oficial, SEC (NVDA y ANT), eventos c5/c6, frentes y regulación
+#     - cron: '0 7 * * 1' # lunes: financiación de los laboratorios, OPV y descubrimiento de Polymarket
   workflow_dispatch:
     inputs:
       tarea:

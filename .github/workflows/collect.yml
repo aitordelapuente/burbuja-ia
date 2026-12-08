@@ -3,8 +3,9 @@
 name: collect
 
 on:
-  schedule:
-    - cron: '15 */6 * * *'
+  # PAUSADO (8 dic 2026): para reactivar, quitar el "# " de las líneas de schedule.
+#   schedule:
+#     - cron: '15 */6 * * *'
   workflow_dispatch:
 
 permissions:
